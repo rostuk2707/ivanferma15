@@ -1,0 +1,84 @@
+body {
+    background: #3c3c3c;
+    color: white;
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+}
+
+header {
+    background: #3c3c3c;
+    padding: 20px;
+    border-bottom: 4px solid red;
+}
+
+.back-btn {
+    display: inline-block;
+    margin: 20px;
+    color: white;
+    background: red;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.move-photo1 {
+  position: relative;
+  left: -30px;   /* в ліво */
+  top: 0px;    /* вниз */
+}
+.move-photo2 {
+  position: relative;
+  right: 0px;   /* вправо */
+  top: 0px;    /* вниз */
+}
+.move-photo3 {
+  position: relative;
+  right: -30px;   /* в ліво */
+  top: 0px;    /* вниз */
+}
+
+
+img {
+  
+    width: 300px;
+    border-radius: 10px;
+    border: 3px solid red;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+video {
+    width: 300px;
+    border-radius: 10px;
+    border: 3px solid red;
+}
+
+audio {
+    margin-top: 10px;
+}
+/* ===== Адаптація під телефон ===== */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+}

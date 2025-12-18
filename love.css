@@ -1,0 +1,62 @@
+body {
+    background: #3c3c3c;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+header {
+    border-bottom: 4px solid red;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.back-btn1 {
+    position: absolute; /* Встановлює абсолютне позиціонування */
+    right: centre;        /* Відступ 10 пікселів від правого краю */
+    top: 125px;       /* Відступ 20 пікселів від верхнього краю */
+    display: inline-block;
+    margin: 20px;
+    color: white;
+    background: red;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+ }
+ img {
+  
+    width: 250px;
+    border-radius: 10px;
+    border: 3px solid red;
+
+}
+.move-photo1 {
+  position: relative;
+  left: -15px;   /* в ліво */
+  top: 100px;    /* вниз */
+}
+/* ===== Адаптація під телефон ===== */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+}

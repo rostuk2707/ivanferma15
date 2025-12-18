@@ -1,0 +1,77 @@
+body {
+    background: #3c3c3c;
+    color: white;
+    margin: 0; 
+    font-family: Arial;
+    text-align: center;
+}
+
+header {
+    background: #3c3c3c;
+    padding: 14 px;
+    border-bottom: 4px solid red;
+}
+
+.back-btn1 {
+    position: absolute; /* Встановлює абсолютне позиціонування */
+    right: 10px;         /* Відступ 10 пікселів від правого краю */
+    top: 85px;       /* Відступ 20 пікселів від верхнього краю */
+    display: inline-block;
+    margin: 20px;
+    color: white;
+    background: red;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+ }
+
+
+/* Стилі для позиціонування кнопки */
+.back-btn2 {
+    position: absolute; /* Встановлює абсолютне позиціонування */
+    left: 10px;         /* Відступ 10 пікселів від лівого краю */
+    top: 85px;       /* Відступ 20 пікселів від верхнього краю */
+    display: inline-block;
+    margin: 20px;
+    color: white;
+    background: red;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+ }
+
+/* Стилі для позиціонування кнопки */
+.back-btn3 {
+    position: absolute; /* Встановлює абсолютне позиціонування */
+    left: 165px;         /* Відступ 10 пікселів від лівого краю */
+    top: 85px;       /* Відступ 20 пікселів від верхнього краю */
+    display: inline-block;
+    margin: 20px;
+    color: white;
+    background: red;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+ }
+ /* ===== Адаптація під телефон ===== */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+}
+

@@ -1,0 +1,68 @@
+body {
+    background: #3c3c3c;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+header {
+    border-bottom: 4px solid red;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.block {
+    border-bottom: 3px solid red;
+    padding: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+ul {
+    background: #777;
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: left;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: red;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+footer {
+    margin-top: 30px;
+    border-top: 4px solid red;
+    padding: 10px;
+}
+/* ===== Адаптація під телефон ===== */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+}
